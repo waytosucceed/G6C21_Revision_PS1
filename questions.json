@@ -1,0 +1,297 @@
+{
+  "heading": "G6Revision Of Module 1",
+  "topics": [
+    {
+      "heading": "Revision Of Module 1",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "When 58 is divided by 9, the quotient is 6.<br> Fill in the blank:<br> 58 = 9 × 6 + ______"
+    ],
+    "input": [""],
+    "answer": ["4"]
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "If 18 × 25 = 450, then<br> 450 ÷ 25 = ______ and 450 ÷ 18 = ______"
+    ],
+    "input": ["",""],
+    "answer": ["18", "25"]
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "0.0063 × ______ = 63"
+    ],
+    "input": [""],
+    "answer": ["10000"]
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "______.______ ÷ 10 = 5.48"
+    ],
+    "input": ["",""],
+    "answer": ["54","8"]
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Sophia has 25 storybooks at home. She received 14 books from her aunt and 21 books from her uncle as present. Later, she bought 19 books from a store.<br>How many books did Sophia receive as present?"
+    ],
+    "options": [
+      { "text": "35" },
+      { "text": "46" },
+      { "text": "54" },
+      { "text": "79" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "A library had 1,250 books on its shelves. It lent out 438 books during the week.<br>How many books remain in the library?"
+    ],
+    "options": [
+      { "text": "812" },
+      { "text": "822" },
+      { "text": "842" },
+      { "text": "792" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Maya saved 2,000 coins in her piggy bank. She spent 785 coins on a toy.<br>How many coins does she have left?"
+    ],
+    "options": [
+      { "text": "1,225" },
+      { "text": "1,315" },
+      { "text": "1,215" },
+      { "text": "1,205" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "A farmer harvested 980 apples. He sold 364 apples at the market.<br>How many apples are left?"
+    ],
+    "options": [
+      { "text": "626" },
+      { "text": "616" },
+      { "text": "606" },
+      { "text": "596" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Ethan had 1,750 stickers. He gave 492 stickers to his friends.<br>How many stickers does he have now?"
+    ],
+    "options": [
+      { "text": "1,268" },
+      { "text": "1,258" },
+      { "text": "1,248" },
+      { "text": "1,218" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "A school bought 3,200 notebooks. During the term, 1,875 notebooks were used.<br>How many notebooks are still unused?"
+    ],
+    "options": [
+      { "text": "1,325" },
+      { "text": "1,425" },
+      { "text": "1,315" },
+      { "text": "1,285" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "A warehouse received 5 pallets of boxes. Each pallet has 40 boxes. They unpacked 2 pallets and replaced them with 30 new boxes per pallet. How many boxes are there in total?"
+    ],
+    "options": [
+      { "text": "180" },
+      { "text": "150" },
+      { "text": "130" },
+      { "text": "140" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "A baker bakes 3 trays of 36 cookies each. He then gives away 48 cookies and packs the rest equally into 6 jars. How many cookies are in each jar?"
+    ],
+    "options": [
+      { "text": "8" },
+      { "text": "10" },
+      { "text": "12" },
+      { "text": "13" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "A box has 270 candies. The store adds 180 more. Then, they pack 50 candies per bag and give away 2 full bags. How many candies are left?"
+    ],
+    "options": [
+      { "text": "280" },
+      { "text": "230" },
+      { "text": "350" },
+      { "text": "300" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "A teacher printed 180 worksheets. She gave 25 to Class A, 35 to Class B, and divided the rest equally among 4 other classes. How many did each of the 4 classes get?"
+    ],
+    "options": [
+      { "text": "30" },
+      { "text": "25" },
+      { "text": "20" },
+      { "text": "22" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "An event had 400 chairs. 120 were placed in Hall A and 150 in Hall B. The rest were stacked in groups of 10. How many groups were stacked?"
+    ],
+    "options": [
+      { "text": "10" },
+      { "text": "12" },
+      { "text": "13" },
+      { "text": "14" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "In the number 5.47, the digit 4 is in which place?"
+    ],
+    "options": [
+      { "text": "Tenths" },
+      { "text": "Hundredths" },
+      { "text": "Ones" },
+      { "text": "Tens" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "Which sign makes the statement true?<br> 0.784 ___ 0.789"
+    ],
+    "options": [
+      { "text": ">" },
+      { "text": "<" },
+      { "text": "=" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "What is 6.5 rounded to the nearest whole number?"
+    ],
+    "options": [
+      { "text": "6" },
+      { "text": "7" },
+      { "text": "6.4" },
+      { "text": "8" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "Which sign makes the statement true?<br> 4 × 2.5 ___ 6 × 3.0"
+    ],
+    "options": [
+      { "text": ">" },
+      { "text": "<" },
+      { "text": "=" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "Divide the following and give the exact answer written as a decimal: 18.6 ÷ 6<br>Quotient = ______.______"
+    ],
+    "input": ["",""],
+    "answer": ["3","1"]
+  },
+  {
+    "questionNo": 21,
+    "question": [
+      "Estimate the sum by rounding each number to the nearest whole number.<br>4.7 + 6.4 + 8.6<br>The sum is approximately ______."
+    ],
+    "options": [
+      { "text": "18" },
+      { "text": "19" },
+      { "text": "20" },
+      { "text": "21" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 22,
+    "question": [
+      "Estimate the difference.<br>Use benchmarks with decimal parts of 0, 0.25, 0.50, and 0.75.<br>8.24 − 1.02 is about ______."
+    ],
+    "options": [
+      { "text": "7.00" },
+      { "text": "7.25" },
+      { "text": "7.50" },
+      { "text": "8.00" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 23,
+    "question": [
+      "Estimate the product.<br>Round each number to its greatest place value, then multiply:<br>47 × 8.63<br>The product is approximately ______."
+    ],
+    "input": [""],
+    "answer": ["450"]
+  },
+  {
+    "questionNo": 24,
+    "question": [
+      "Pick the expression with the better compatible numbers to estimate: 198 ÷ 6"
+    ],
+    "options": [
+      { "text": "200 ÷ 6" },
+      { "text": "180 ÷ 6" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 26,
+    "question": [
+      "Use the expression you picked to estimate the quotient of 198 ÷ 6. <br>Estimated quotient = ______"
+    ],
+    "input": [""],
+    "answer": ["30"]
+  }
+]
+
+    }
+  ]
+}
